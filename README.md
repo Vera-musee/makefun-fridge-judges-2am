@@ -6,6 +6,11 @@
 
 Fourth visit at 2 AM and the cheese has not changed, so either eat it or admit this is now a staring contest.
 
-Run: `OUTPUT_DIR=/tmp/out python3 main.py`
+## Try it yourself
 
-109 characters · sha256 `bf834c5783bcd971510dc8b0549d60477cfc12994fc439ceb9567015d2569e70`
+Point `OUTPUT_DIR` at any writable directory and execute
+`python3 main.py` from this folder. You will see the sentence printed
+to your terminal, and an identical copy lands in `entry.txt` in the
+chosen directory. Without `OUTPUT_DIR`, the script consults
+`MAKEFUN_OUTPUT_DIR` next, defaulting to `/output` after that.
+Nothing beyond the standard library is required.
